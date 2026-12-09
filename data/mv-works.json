@@ -18,6 +18,36 @@
         	"指定しなくてもいいです"
         ]
     },
+	"ridaisai2026": [
+		{
+			"embed": "<iframe width='560' height='315' src='https://www.youtube.com/embed/yhLkzPhKOuo?si=AAaJvfCvZW64xQgn' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>",
+			"title": "life",
+			"authors":[
+				"b81f4f9fad"
+			]
+		},
+		{
+			"embed": "<iframe width='560' height='315' src='https://www.youtube.com/embed/fc5Z1N0m5pg?si=xN1sn6VQgH1Rsfhm' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>",
+			"title": "ITC2",
+			"authors":[
+				"b81f4f9fad"
+			]
+		},
+		{
+			"embed": "<iframe width='560' height='315' src='https://www.youtube.com/embed/HrjiU5WbZgc?si=f_Zi1KCW6k81KL6A' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>",
+			"title": "螺旋回転と化したITC",
+			"authors":[
+				"ユージ"
+			]
+		},
+		{
+			"embed": "<iframe width='560' height='315' src='https://www.youtube.com/embed/XcxywRPBx4c?si=nY2IfA4IDciegmXW' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>",
+			"title": "インスタのリールでよく見るあれ",
+			"authors":[
+				"泡"
+			]
+		}
+	],
 	"ridaisai2025": [
 		{
 			"embed": "<iframe width='560' height='315' src='https://www.youtube.com/embed/P3X9RyOiSPo?si=faq27fAzgjpUOPvo' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>",

@@ -72,6 +72,12 @@
 
     <section class="wrapper-wide">
         <div id="mv-works">
+            <h3 class="m-1">2026年度</h3>
+            <div class="row justify-content-around">
+                <mv-work class="my-4" v-for="(item, index) in items.ridaisai2026" :item="item" :index="index">
+                </mv-work>
+            </div>
+
             <h3 class="m-1">2024年度</h3>
             <div class="row justify-content-around">
                 <mv-work class="my-4" v-for="(item, index) in items.ritaisai2024" :item="item" :index="index">
